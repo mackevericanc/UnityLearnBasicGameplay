@@ -664,6 +664,8 @@ GameObject:
   - component: {fileID: 6135091627463865989}
   - component: {fileID: 304591476337343566}
   - component: {fileID: 7665636071060539769}
+  - component: {fileID: 3166895373533948783}
+  - component: {fileID: 4322934530503085625}
   m_Layer: 0
   m_Name: Animal_Chicken_White
   m_TagString: Untagged
@@ -728,7 +730,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7dc321b3c80d0db40b6fce28949e32cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveForward
-  speed: 20
+  speed: 15
 --- !u!114 &7665636071060539769
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -741,6 +743,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 085815c2e6386dc4ea487e4f52ff5a90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyOutOfBounds
+--- !u!65 &3166895373533948783
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019179990079041482}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 8.066352, y: 17.092375, z: 19.860966}
+  m_Center: {x: -0.04401472, y: 8.046182, z: 1.3208812}
+--- !u!114 &4322934530503085625
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4019179990079041482}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfcdbb7860fbbf441baf140c76763b23, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeleteOnColllision
 --- !u!1 &4108911703034408003
 GameObject:
   m_ObjectHideFlags: 0
